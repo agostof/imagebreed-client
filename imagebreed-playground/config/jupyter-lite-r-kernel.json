@@ -1,0 +1,23 @@
+{
+  "jupyter-lite-schema-version": 0,
+  "jupyter-config-data": {
+    "appName": "ImageBreed Playground (Python + R experimental)",
+    "appUrl": "./lab",
+    "disabledExtensions": [],
+    "federated_extensions": []
+  },
+  "LiteBuildConfig": {
+    "contents": [
+      "content"
+    ],
+    "run_prestart": [
+      "scripts/prestart.generated.js"
+    ],
+    "output_dir": "dist-r"
+  },
+  "XeusAddon": {
+    "environment_file": [
+      "config/environment-r.yml"
+    ]
+  }
+}

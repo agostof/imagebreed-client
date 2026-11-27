@@ -1,0 +1,5 @@
+# Compiled runtime dependencies are supplied by the Pyodide distribution.
+ipywidgets
+anywidget
+plotly
+{project}

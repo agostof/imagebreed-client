@@ -1,0 +1,19 @@
+{
+  "jupyter-lite-schema-version": 0,
+  "jupyter-config-data": {
+    "appName": "ImageBreed Playground",
+    "appUrl": "./lab",
+    "disabledExtensions": [],
+    "federated_extensions": [],
+    "terminalsAvailable": true
+  },
+  "LiteBuildConfig": {
+    "contents": [
+      "content"
+    ],
+    "run_prestart": [
+      "scripts/prestart.generated.js"
+    ],
+    "output_dir": "./dist"
+  }
+}

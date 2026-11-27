@@ -30,3 +30,19 @@ htmlcov/
 Thumbs.db
 .vscode/
 .idea/
+
+# Generated Playground build files
+/imagebreed-playground/dist-r/
+/imagebreed-playground/dist-xeus-python/
+/imagebreed-playground/.cache/
+/imagebreed-playground/.cockle_temp/
+/imagebreed-playground/.jupyterlite.doit.db
+/imagebreed-playground/.playground-build-*/
+/imagebreed-playground/cockle-files.txt
+/imagebreed-playground/cockle_wasm_env/
+/imagebreed-playground/environment.yml
+/imagebreed-playground/content/pypi-runtime/
+/imagebreed-playground/config/piplite-runtime-urls.generated.json
+/imagebreed-playground/scripts/prestart.generated.js
+/imagebreed-playground/content/notebooks/imagebreed-distribution.generated.txt
+build_test/

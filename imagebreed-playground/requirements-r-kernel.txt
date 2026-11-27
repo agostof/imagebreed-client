@@ -1,0 +1,2 @@
+-r requirements.txt
+jupyterlite-xeus==4.5.1

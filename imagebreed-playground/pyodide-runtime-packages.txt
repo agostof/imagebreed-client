@@ -1,0 +1,12 @@
+ipywidgets
+anywidget
+plotly
+{project}
+numpy
+requests
+rasterio
+shapely
+pandas
+pillow
+matplotlib
+opencv-python
